@@ -54,3 +54,7 @@ antes y después de minimizar (cloqueado). El instalador copia exe + wgc_core.dl
   (`%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup`).
 - WindowTop desinstalado, hosts sin `windowtop.info`, certificado Hermes MITM Root CA borrado
   y acceso directo `Renovar WindowTop.lnk` eliminado.
+
+## Arranque oculto en bandeja (2026-12-17)
+Nueva opción CLI `--hidden` (alias `--tray`): oculta la ventana principal al arrancar y deja el proceso en el icono de bandeja (se restaura con «Abrir»/doble clic). Acceso directo de Inicio:
+`...\Startup\OnTopReplica.lnk` → `OnTopReplica.exe --hidden`. Verificado: proceso vivo, 0 ventanas visibles, log `Starting hidden in the notification area`.
